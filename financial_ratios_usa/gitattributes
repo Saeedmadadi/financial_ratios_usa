@@ -1,0 +1,10 @@
+*.ipynb linguist-language=Jupyter Notebook
+
+*.py linguist-language=Python
+
+*.gitattributes linguist-vendored
+*.gitignore linguist-vendored
+README.md linguist-documentation
+requirements.txt linguist-vendored
+*.json linguist-vendored
+*.csv linguist-vendored
